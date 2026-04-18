@@ -1,0 +1,30 @@
+[
+    {
+        "id": "json_osint_001",
+        "type": "OSINT",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "timestamp": "2026-04-18T09:00:00Z",
+        "source": "Cyber Threat Intel Feed",
+        "description": "C2 server beacon detected in Chennai subnet range. Possible botnet staging."
+    },
+    {
+        "id": "json_humint_001",
+        "type": "HUMINT",
+        "latitude": 21.1702,
+        "longitude": 72.8311,
+        "timestamp": "2026-04-18T07:30:00Z",
+        "source": "Ground Informant Delta-9",
+        "description": "Weapons cache reported near Surat industrial zone. Requires verification."
+    },
+    {
+        "id": "json_imint_001",
+        "type": "IMINT",
+        "latitude": 23.0225,
+        "longitude": 72.5714,
+        "timestamp": "2026-04-17T15:45:00Z",
+        "source": "Satellite Feed Gamma",
+        "description": "New antenna array construction at Ahmedabad outskirts. Estimated completion 70%.",
+        "image_url": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=400&h=300&fit=crop"
+    }
+]

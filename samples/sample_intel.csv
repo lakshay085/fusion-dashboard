@@ -1,0 +1,7 @@
+id,type,latitude,longitude,timestamp,source,description
+osint_sample_001,OSINT,28.5355,77.3910,2026-04-18T14:00:00Z,News Wire Alpha,Reports of infrastructure buildup near Noida Sector 62
+osint_sample_002,OSINT,19.2183,72.9781,2026-04-18T12:30:00Z,Social Monitor,Trending discussions about military exercise near Thane
+humint_sample_001,HUMINT,26.8467,80.9462,2026-04-17T23:15:00Z,Field Agent Fox-2,Informant reports unknown cargo shipment at Lucknow depot
+humint_sample_002,HUMINT,23.2599,77.4126,2026-04-18T06:45:00Z,Local Asset Network,New safehouse identified in Bhopal old quarter area
+imint_sample_001,IMINT,31.1048,77.1734,2026-04-18T05:00:00Z,Satellite Pass Bravo,Vehicle staging area detected near Shimla forward base
+imint_sample_002,IMINT,25.4358,81.8463,2026-04-17T18:20:00Z,Drone Recon Unit 4,Bridge construction activity at Prayagraj crossing
