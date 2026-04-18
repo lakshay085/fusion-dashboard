@@ -1,7 +1,9 @@
-require('dotenv').config({ path: '../.env' });
+const path = require('path');
+// Load .env: try local first (Render), then parent dir (local dev)
+require('dotenv').config({ path: path.resolve(__dirname, '.env') });
+require('dotenv').config({ path: path.resolve(__dirname, '..', '.env') });
 const express = require('express');
 const cors = require('cors');
-const path = require('path');
 
 const osintRoutes = require('./routes/osint');
 const imintRoutes = require('./routes/imint');
